@@ -1,0 +1,56 @@
+{
+  "name": "github-trending",
+  "version": "1.0.0",
+  "description": "A CLI tool and Claude Code skill to fetch GitHub daily trending repositories",
+  "main": "dist/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "run": "node dist/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "echo \"No linter configured\"",
+    "format": "echo \"No formatter configured\"",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "github",
+    "trending",
+    "cli",
+    "typescript",
+    "scraper",
+    "claude-code",
+    "skill"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/github-trending.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/github-trending/issues"
+  },
+  "homepage": "https://github.com/yourusername/github-trending#readme",
+  "bin": {
+    "github-trending": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "@types/cheerio": "^0.22.35",
+    "@types/node": "^25.6.0",
+    "axios": "^1.15.0",
+    "cheerio": "^1.2.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
